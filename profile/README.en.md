@@ -10,13 +10,7 @@
 
 > *Life, I think, is like the rain. In the rain, listen to its light cadence; after the rain, take in the clear water and fresh greens. Listen to this wide world, and feel its moving moments.*
 
-**雨后初晴社** (`rainafter-labs`) is a small independent group named after the personal blog [rainafter.cn](https://www.rainafter.cn). We're here for one simple thing: building applications we genuinely enjoy using.
-
-### What We Build
-
-- **Apps we use ourselves** — When something in daily life feels clunky or missing, we try building a calmer, better-fitting version across Web, Android, and desktop/mobile stacks.
-- **Quiet, self-contained tools** — If a tool doesn't need the internet, it asks for zero network permissions. Whatever can run locally stays on your device.
-- **Details that hold up** — Typography, color, motion, and the code underneath all matter. "Good enough to work" isn't the bar; feeling right every time you open it is.
+**雨后初晴社** (`rainafter-labs`) is a small independent group. We're here for one simple thing: building applications we genuinely enjoy using.
 
 ### How We Work
 
